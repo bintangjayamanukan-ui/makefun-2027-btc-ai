@@ -7,7 +7,9 @@ in 2027 to /output/entry.txt (or $ENTRY_OUTPUT).
 The line makes one falsifiable call — a price threshold for Bitcoin and a
 share of on-chain volume settled by AI agents — with a single honest
 hedge: one major agent exploit freezing autonomous wallets would break it.
-By the end of 2027 anyone can check both numbers against public data.
+By the end of 2027 anyone can check both numbers against public data:
+the Bitcoin price against any market feed, and the agents' volume share
+against on-chain analytics that tag autonomous-wallet flows.
 """
 
 import os
